@@ -1,6 +1,6 @@
 English version is coming soon!
 
-# ORCID Integration
+# ORCID Integration an der TU Dortmund
 
 Die ORCID-Integration besteht technisch im Wesentlichen aus zwei Teilen: der Verknüpfung von ORCID iD mit der institutionellen ID einer forschenden Person sowie einem Verfahren für den Datenaustausch zwischen der ORCID-Plattform und institutionellen Systemen.
 
